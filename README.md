@@ -13,7 +13,6 @@
   🎓 IBM Data Science Professional Certificate | Cornell Hotel School <br>
   📂 <a href="https://github.com/MOO242/Mohamed-s-Portfolio-">Portfolio</a> •
   🤗 <a href="https://huggingface.co/spaces/MoAlrazek/HotelPerformanceOptimizer">Live Demo</a> •
-  🎓 <a href="https://github.com/MOO242/sql-lessons/tree/main">SQL Educational Series</a>
 </p>
 
 ---
